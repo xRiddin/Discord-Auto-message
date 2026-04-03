@@ -137,10 +137,10 @@ def main():
             send_message(conn, info[3], message_data, header_data)
             conn.close()
 
-            random_sleep(delay_between_messages, 1, 10)
+            random_sleep(delay_between_messages, 0, 0)
 
         print(f"{get_timestamp()} Finished sending all messages!")
-        random_sleep(sleep_time, 20, 1200)
+        random_sleep(sleep_time, 0, 0)
 
 
 if __name__ == "__main__":
