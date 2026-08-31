@@ -1,3 +1,5 @@
+
+
 # Discord Auto Messenger
 
 This Python script enables automated messaging in a Discord channel, enhancing the experience by sending messages from a chat dataset to mimic human-like behavior.
@@ -14,6 +16,7 @@ This Python script enables automated messaging in a Discord channel, enhancing t
     ```
 
 3. (Optional) Customize the message content by editing **messages.txt**, adding messages on separate lines. By default, random messages are provided.
+4. On first use, run `python auto.py --config` to create the required `info.txt` configuration file.
 
 ## Usage
 
