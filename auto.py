@@ -127,6 +127,7 @@ def main():
         try:
             with open(MESSAGES_FILE, "r") as file:
                 messages = file.read().splitlines()
+            random.shuffle(messages)
         except FileNotFoundError:
             print(f"{get_timestamp()} Messages file not found.")
             return
